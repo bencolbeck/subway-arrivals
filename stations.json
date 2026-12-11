@@ -1,0 +1,40 @@
+{
+  "_comment": "Curated stations this sign knows about. 'direction' in settings.json indexes 'platforms'. N = northbound. Stop IDs are from the MTA supplemented static GTFS stops.txt (parent_station + N/S platform suffix). Use scripts/find_station.py to add more.",
+
+  "franklin-av-ac": {
+    "name": "Franklin Av",
+    "parent_station": "A45",
+    "platforms": { "N": "A45N", "S": "A45S" },
+    "routes": ["A", "C"],
+    "line": "IND Fulton Street Line",
+    "manhattan_bound": "N"
+  },
+
+  "kingston-throop-avs": {
+    "name": "Kingston-Throop Avs",
+    "parent_station": "A47",
+    "platforms": { "N": "A47N", "S": "A47S" },
+    "routes": ["A", "C"],
+    "line": "IND Fulton Street Line",
+    "manhattan_bound": "N"
+  },
+
+  "bedford-nostrand-avs": {
+    "name": "Bedford-Nostrand Avs",
+    "parent_station": "G33",
+    "platforms": { "N": "G33N", "S": "G33S" },
+    "routes": ["G"],
+    "line": "IND Crosstown Line",
+    "note": "G train only -- NOT the A/C, and the G never enters Manhattan. Northbound (N) heads toward Court Sq, Queens; southbound toward Church Av. Kept because you named it; delete if you meant Nostrand Av (A/C) below."
+  },
+
+  "nostrand-av-ac": {
+    "name": "Nostrand Av",
+    "parent_station": "A46",
+    "platforms": { "N": "A46N", "S": "A46S" },
+    "routes": ["A", "C"],
+    "line": "IND Fulton Street Line",
+    "manhattan_bound": "N",
+    "note": "The A/C station nearest Bedford-Nostrand Avs (G33). Added in case this is the A/C stop you meant."
+  }
+}

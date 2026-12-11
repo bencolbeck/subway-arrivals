@@ -1,0 +1,14 @@
+resources
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+
+# Cached MTA static GTFS (downloaded by scripts/find_station.py)
+data/
+
+# Local-only config overrides and atomic-write temp files
+settings.local.json
+*.tmp

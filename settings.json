@@ -1,0 +1,19 @@
+{
+  "station": "franklin-av-ac",
+  "lines": ["A", "C"],
+  "direction": "N",
+  "cycle_directions": false,
+  "cycle_interval_seconds": 15,
+  "mode": "compact",
+  "max_trains": 3,
+  "brightness": 60,
+  "walk_time_minutes": 0,
+  "sleep": {
+    "enabled": false,
+    "start": "01:00",
+    "end": "06:00",
+    "dim_brightness": 10
+  },
+  "feed_refresh_seconds": 30,
+  "stale_after_seconds": 180
+}
